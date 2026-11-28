@@ -1,6 +1,6 @@
 # CCSFEN1L SOFTWARE ENGINEERING
 
-**Proposed Thesis:** *Under Evaluation – Motorcycle Helmet Violation Detection or Real-Time Crowd Density Estimation*
+**Proposed Thesis:** *Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision*
 
 This repository holds Team EarlyOut's laboratory work, proposal artifacts, and proof-of-concept spike for **CCSFEN1L Software Engineering (2nd Term, A.Y. 2026-2027).**
 
