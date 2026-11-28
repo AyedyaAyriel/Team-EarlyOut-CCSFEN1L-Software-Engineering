@@ -141,12 +141,3 @@ The team will use AI tools responsibly by:
 - Ensuring that final project decisions and deliverables are reviewed and understood by the team.
 
 AI tools will serve as development and learning assistants rather than replacements for the team's own research, analysis, and implementation.
-
-# LICENSE
-No license has been selected for this repository yet. Licensing terms will be determined by the team based on project requirements and applicable academic guidelines.
-
----
-
-**Team EarlyOut**
-CCSFEN1L – Software Engineering
-2nd Term, A.Y. 2026–2027
