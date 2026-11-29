@@ -82,6 +82,17 @@ This proposed project explores the use of computer vision to estimate the number
 - Crowd limit monitoring and alert generation.
 - Evaluation of counting accuracy and processing speed.
 
+
+### To do's (for now)
+- Make our project create safe and fast routes if our project detects emergency overcrowdment.
+
+- Make our project automatically call emergency services when our project detects emergency circumstances as fast as possible.
+
+- Make our project guide users on how to contain overcrowdment when emergency arises.
+
+- Make our project user friendly so that other users will not be confused on how our project works.
+
+
 **Proposal file:** docs/proposals/Crowd-Density-Proposal.txt
 
 *The final research topic will be determined after the team evaluates both proposals.*
