@@ -1,9 +1,5 @@
 <h1 align="center"> Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision </h1>
 
-<h1 align="center"> Repository Development </h1>
- <p align="center"> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
-Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established. </p>
-
 <h1 align="center"> GETTING STARTED </h1>
 
 ```
@@ -32,6 +28,9 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 │
 └── labs/
 ```
+<h1 align="center"> Repository Development </h1>
+ <p align="center"> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
+Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established. </p>
 
 <h1 align="center"> DIRECTORY DESCRIPTION </h1>
 
