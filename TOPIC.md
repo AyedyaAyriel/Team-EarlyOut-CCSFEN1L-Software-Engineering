@@ -1,6 +1,6 @@
 | TOPICS | PARADIGM | LAB | IMPACT | FEASIBILITY | STATUS |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision** | Public Safety / Deep Learning (Computer Vision) | `--` | 5/5 | 5/5 | **Selected** |
+| **Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision** | Public Safety / Deep Learning (Computer Vision) | `--` | 2/5 | 5/5 | **Selected** |
 | **Motorcycle Helmet Violation Detection and License Plate Recognition Using YOLOv8 and OCR** | Traffic Enforcement / Object Detection & OCR | `--` | 3/5 | 4/5 | Evaluated (Not Selected) |
 
 ---
@@ -19,7 +19,7 @@
 * **Biggest risk:**
   * *Privacy and ethical consent:* Capturing footage of students and staff raises data privacy concerns. **Mitigation:** Implement automated real-time face detection and Gaussian blurring on all incoming frames so no personally identifiable facial features are stored, logged, or displayed strictly limiting the system to anonymous headcount and spatial density estimation.
   * *Lighting and camera-angle variance:* Changes in indoor canteen lighting and camera elevation can skew density predictions. **Mitigation:** Apply data augmentation (brightness/contrast jitter, perspective scaling) and fine-tune on multi-angle campus footage.
-* **Team interest:** 5/5 | **Feasibility:** 4/5
+* **Team interest:** 2/5 | **Feasibility:** 5/5
 * **Proposal File:** `docs/proposals/Crowd-Density-Proposal.txt`
 
 ---
