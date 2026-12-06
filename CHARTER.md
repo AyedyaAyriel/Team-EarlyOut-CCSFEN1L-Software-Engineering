@@ -1,9 +1,7 @@
 # TEAM EARLYOUT – TEAM CHARTER
 
 ## 1. Purpose
-This team charter outlines the structure, roles, responsibilities, and working agreements of Team EarlyOut for the CCSFEN1L Software Engineering course (2nd Term, A.Y. 2026–2027).
-
-It serves as a guide for team coordination, task distribution, communication, and collaboration throughout the project.
+This team charter outlines the structure, roles, responsibilities, and working agreements of Team EarlyOut for the CCSFEN1L Software Engineering course (2nd Term, A.Y. 2026–2027). It serves as a guide for team coordination, task distribution, communication, and collaboration throughout the project.
 
 ## 2. Team Members and Roles
 | Member | Role	| Backup |
@@ -13,12 +11,12 @@ It serves as a guide for team coordination, task distribution, communication, an
 | Rovee Supena | Research Lead & Data Lead	| Zet Emerson |
 
 ## 3. Roles and Responsibilities
-- Project Lead (Scrum Master) & QA: Oversees team coordination, task assignments, project progress, and quality assurance.
-- Technical Lead (Architect): Handles technical planning, system architecture, design decisions, and technical documentation.
-- Research Lead & Data Lead: Manages research activities, literature reviews, dataset collection, data preparation, and research documentation.
+- **Project Lead (Scrum Master) & QA:** Oversees team coordination, task assignments, project progress, and quality assurance.
+- **Technical Lead (Architect):** Handles technical planning, system architecture, design decisions, and technical documentation.
+- **Research Lead & Data Lead:** Manages research activities, literature reviews, dataset collection, data preparation, and research documentation.
 
 ## 4. Working Agreements
-All team members agree to:
+**All team members agree to:**
 
 - Communicate regularly and respectfully.
 - Complete assigned tasks within agreed deadlines.
