@@ -1,6 +1,6 @@
 # CCSFEN1L SOFTWARE ENGINEERING
 
-**Proposed Thesis:** *Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision*
+**Proposed Thesis:** Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision
 
 This repository holds Team EarlyOut's laboratory work, proposal artifacts, and proof-of-concept spike for **CCSFEN1L Software Engineering (2nd Term, A.Y. 2026-2027).**
 
@@ -59,45 +59,38 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 ## THESIS PROPOSALS
 The team is currently considering two potential research projects:
 
-**1. Motorcycle Helmet Violation Detection and License Plate Recognition Using YOLOv8 and OCR**
-This proposed project explores the use of computer vision to identify motorcycle riders who are not wearing helmets and recognize their license plate numbers.
+### 1. Motorcycle Helmet Violation Detection and License Plate Recognition Using YOLOv8 and OCR
+This proposed project explores the use of computer vision to identify motorcycle riders who are not wearing helmets and recognize their license plate numbers. The system will investigate YOLOv8 for object detection and Optical Character Recognition (OCR) for extracting license plate information.
 
-*The system will investigate YOLOv8 for object detection and Optical Character Recognition (OCR) for extracting license plate information.*
-
-### Main research focus:
-
+**Main research focus:**
 - Motorcycle and helmet detection.
 - Identification of helmet violations.
 - License plate recognition using OCR.
 - Evaluation of detection accuracy and processing speed.
 
-**Proposal file:** docs/proposals/Helmet-Detection-Proposal.txt
+**Proposal file:** `docs/proposals/Helmet-Detection-Proposal.txt`
 
-**2. Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision**
-This proposed project explores the use of computer vision to estimate the number of people in university hallways and canteens.
+---
 
-*The system will investigate CSRNet for crowd density estimation and compare its performance with simpler object-detection-based counting methods.*
+### 2. Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision
+This proposed project explores the use of computer vision to estimate the number of people in high-traffic university hallways and canteens, particularly during peak hours, campus events, and emergencies such as natural disasters. The system will investigate CSRNet for crowd density estimation and compare its performance with simpler object-detection-based counting methods. To address data privacy and consent concerns, the system will apply real-time face blurring to ensure individuals are counted without being identified.
 
-### Main research focus:
-
-- Crowd image collection and annotation.
-- People counting and density estimation.
+**Main research focus:**
+- Privacy-preserving crowd image collection (with automated face blurring) and annotation.
+- People counting and density estimation using CSRNet.
 - Comparison of different counting approaches.
-- Crowd limit monitoring and alert generation.
+- Crowd limit monitoring and real-time overcrowding alert generation.
 - Evaluation of counting accuracy and processing speed.
 
+**Potential To-Do's (Under Consideration):**
+- Compute and recommend safe, fast alternative routes to split and disperse foot traffic when emergency overcrowding is detected.
+- Automatically notify or contact emergency services as quickly as possible during critical emergency events.
+- Provide actionable crowd-containment guidance to help users and staff manage bottlenecks during emergencies.
+- Design a clear, user-friendly interface so users can easily understand alerts and follow routing instructions without confusion.
 
-### To do's (for now)
-- Make our project create safe and fast routes if our project detects emergency overcrowdment.
+**Proposal file:** `docs/proposals/Crowd-Density-Proposal.txt`
 
-- Make our project automatically call emergency services when our project detects emergency circumstances as fast as possible.
-
-- Make our project guide users on how to contain overcrowdment when emergency arises.
-
-- Make our project user friendly so that other users will not be confused on how our project works.
-
-
-**Proposal file:** docs/proposals/Crowd-Density-Proposal.txt
+---
 
 *The final research topic will be determined after the team evaluates both proposals.*
 
