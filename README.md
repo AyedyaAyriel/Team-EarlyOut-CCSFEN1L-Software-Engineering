@@ -94,15 +94,6 @@ This proposed project explores the use of computer vision to estimate the number
 
 *The final research topic will be determined after the team evaluates both proposals.*
 
-# LABORATORY ACTIVITIES
-This section tracks the team's laboratory exercises and deliverables throughout the course.
-
-| LAB | PARADIGM | FOLDER | STATUS |
-|------|----|-----------|----------|
-| TO BE UPDATED | To be determined | To be added | Pending |
-
-_Laboratory entries will be updated as activities are assigned, completed, and reviewed._
-
 # PROOF OF CONCEPT
 The team plans to develop a proof of concept (POC) to demonstrate the feasibility of the selected research topic.
 The POC will serve as an initial implementation used to test the proposed technologies, evaluate their capabilities, and identify possible technical limitations.
