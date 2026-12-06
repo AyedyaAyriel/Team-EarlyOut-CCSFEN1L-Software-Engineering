@@ -1,5 +1,3 @@
-# TEAM EARLYOUT – TEAM CHARTER
-
 ## 1. Purpose
 This team charter outlines the structure, roles, responsibilities, and working agreements of Team EarlyOut for the CCSFEN1L Software Engineering course (2nd Term, A.Y. 2026–2027). It serves as a guide for team coordination, task distribution, communication, and collaboration throughout the project.
 
