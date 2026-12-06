@@ -8,14 +8,6 @@ This repository holds Team EarlyOut's laboratory work, proposal artifacts, and p
 > The repository is currently used primarily for documentation, proposal development, and laboratory activities.
 Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established.
 
-# Team EarlyOut
-
-| MEMBER | ROLE | BACKUP |
-|--------|-------|-------|
-| Ija Iriel Tarun | Project Lead (Scrum Master) & QA | Zet Emerson |
-| Zet Emerson Kagahastian | Technical Lead (Architect) | Rovee Supena |
-| Rovee Supena | Research Lead & Data Lead | Zet Emerson |
-
 # GETTING STARTED
 ```
 git clone https://github.com/AyedyaAyriel/Team-EarlyOut-CCSFEN1L-Software-Engineering.git
