@@ -4,6 +4,10 @@
 
 This repository holds Team EarlyOut's laboratory work, proposal artifacts, and proof-of-concept spike for **CCSFEN1L Software Engineering (2nd Term, A.Y. 2026-2027).**
 
+## Repository Development
+> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
+Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established.
+
 # Team EarlyOut
 
 | MEMBER | ROLE | BACKUP |
@@ -12,12 +16,12 @@ This repository holds Team EarlyOut's laboratory work, proposal artifacts, and p
 | Zet Emerson Kagahastian | Technical Lead (Architect) | Rovee Supena |
 | Rovee Supena | Research Lead & Data Lead | Zet Emerson |
 
-## Team Responsibilities
-All members are expected to participate in discussions, contribute to deliverables, review one another's work, and communicate project concerns.
+# GETTING STARTED
+```
+git clone https://github.com/AyedyaAyriel/Team-EarlyOut-CCSFEN1L-Software-Engineering.git
+cd Team-EarlyOut-CCSFEN1L-Software-Engineering
 
-- **Project Lead (Scrum Master)**: Coordinates team activities, monitors project progress, manages tasks, and ensures that deliverables meet the required standards.
-- **Technical Lead (Architect)**: Oversees technical decisions, system architecture, technology selection, and implementation standards.
-- **Research Lead & Data Lead**: Handles research documentation, dataset collection, data preparation, literature review, and evaluation of research findings.
+```
 
 # REPOSITORY LAYOUT
 
@@ -97,27 +101,6 @@ This proposed project explores the use of computer vision to estimate the number
 
 *The final research topic will be determined after the team evaluates both proposals.*
 
-# GETTING STARTED
-```
-git clone https://github.com/AyedyaAyriel/Team-EarlyOut-CCSFEN1L-Software-Engineering.git
-cd Team-EarlyOut-CCSFEN1L-Software-Engineering
-
-```
-
-## Repository Development
-The repository is currently used primarily for documentation, proposal development, and laboratory activities.
-Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established.
-
-# HOW WE WORK
-Team EarlyOut follows a collaborative development approach based on Software Engineering principles.
-Our working agreements include:
-- **Task Assignment:** Tasks are distributed according to each member's responsibilities and current workload.
-- **Version Control:** Git and GitHub are used to manage files, track changes, and maintain project history.
-- **Communication:** Members coordinate through group discussions and provide updates about assigned tasks.
-- **Documentation:** Research findings, design decisions, and project progress are documented in the repository.
-- **Code Review:** Changes to the project should be reviewed by another team member before being integrated into the main branch.
-- **Quality Assurance:** Project outputs are checked for correctness, completeness, and compliance with project requirements.
-
 # LABORATORY ACTIVITIES
 This section tracks the team's laboratory exercises and deliverables throughout the course.
 
@@ -139,16 +122,3 @@ Depending on the selected topic, the POC may include:
 - A simple demonstration of the proposed system.
 
 The scope and implementation details will be finalized after the thesis topic has been selected.
-
-# USE OF AI TOOLS
-AI-assisted tools may be used during the development of this project to support research, brainstorming, documentation, debugging, and understanding technical concepts.
-
-The team will use AI tools responsibly by:
-
-- Reviewing and verifying AI-generated information.
-- Understanding the code and documentation produced with AI assistance.
-- Avoiding the submission of unverified AI-generated results as actual experimental findings.
-- Maintaining transparency regarding AI assistance when required.
-- Ensuring that final project decisions and deliverables are reviewed and understood by the team.
-
-AI tools will serve as development and learning assistants rather than replacements for the team's own research, analysis, and implementation.
