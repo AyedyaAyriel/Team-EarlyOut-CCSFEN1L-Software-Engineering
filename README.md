@@ -1,21 +1,18 @@
-# CCSFEN1L SOFTWARE ENGINEERING
+<h1 align="center"> Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision </h1>
 
-**Proposed Thesis:** Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision
+<h1 align="center"> Repository Development </h1>
+ <p align="center"> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
+Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established. </p>
 
-This repository holds Team EarlyOut's laboratory work, proposal artifacts, and proof-of-concept spike for **CCSFEN1L Software Engineering (2nd Term, A.Y. 2026-2027).**
+<h1 align="center"> GETTING STARTED </h1>
 
-## Repository Development
-> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
-Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established.
-
-# GETTING STARTED
 ```
 git clone https://github.com/AyedyaAyriel/Team-EarlyOut-CCSFEN1L-Software-Engineering.git
 cd Team-EarlyOut-CCSFEN1L-Software-Engineering
 
 ```
 
-# REPOSITORY LAYOUT
+<h1 align="center"> REPOSITORY LAYOUT </h1>
 
 ```
 Team-EarlyOut-CCSFEN1L-Software-Engineering/
@@ -36,7 +33,8 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 └── labs/
 ```
 
-# DIRECTORY DESCRIPTION
+<h1 align="center"> DIRECTORY DESCRIPTION </h1>
+
 | DIR / FILE | DESCRIPTION |
 |------------|-------------|
 | README.md | Main repository documentation and project overview. |
