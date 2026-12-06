@@ -1,5 +1,8 @@
 <h1 align="center"> Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision </h1>
 
+<p align="center"> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
+Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established. </p>
+
 <h1 align="center"> GETTING STARTED </h1>
 
 ```
@@ -28,19 +31,50 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 │
 └── labs/
 ```
-<h1 align="center"> Repository Development </h1>
- <p align="center"> The repository is currently used primarily for documentation, proposal development, and laboratory activities.
-Python environment setup, dependency installation, and automated test commands will be added once the proof-of-concept implementation and its dependencies are established. </p>
 
 <h1 align="center"> DIRECTORY DESCRIPTION </h1>
 
-| DIR / FILE | DESCRIPTION |
-|------------|-------------|
-| README.md | Main repository documentation and project overview. |
-| CHARTER.md | Team structure, responsibilities, and working agreements. |
-| TOPIC.md | Overview and justification of the selected thesis topic. |
-| docs/proposals/ | Contains the team's proposed thesis topics. |
-| docs/requirements/ | Contains system requirements, user stories, and specifications. |
-| docs/architecture/ | Contains architecture diagrams, design decisions, and technical documentation. |
-| docs/testing/ | Contains test plans, test cases, and evaluation results. |
-| labs/ | Contains laboratory exercises, activities, and their corresponding outputs. |
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th>DIR / FILE</th>
+        <th>DESCRIPTION</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>README.md</code></td>
+        <td>Main repository documentation and project overview.</td>
+      </tr>
+      <tr>
+        <td><code>CHARTER.md</code></td>
+        <td>Team structure, responsibilities, and working agreements.</td>
+      </tr>
+      <tr>
+        <td><code>TOPIC.md</code></td>
+        <td>Overview and justification of the selected thesis topic.</td>
+      </tr>
+      <tr>
+        <td><code>docs/proposals/</code></td>
+        <td>Contains the team's proposed thesis topics.</td>
+      </tr>
+      <tr>
+        <td><code>docs/requirements/</code></td>
+        <td>Contains system requirements, user stories, and specifications.</td>
+      </tr>
+      <tr>
+        <td><code>docs/architecture/</code></td>
+        <td>Contains architecture diagrams, design decisions, and technical documentation.</td>
+      </tr>
+      <tr>
+        <td><code>docs/testing/</code></td>
+        <td>Contains test plans, test cases, and evaluation results.</td>
+      </tr>
+      <tr>
+        <td><code>labs/</code></td>
+        <td>Contains laboratory exercises, activities, and their corresponding outputs.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
