@@ -1,6 +1,6 @@
 | TOPICS | PARADIGM | LAB | IMPACT | FEASIBILITY | STATUS |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision** | Public Safety / Deep Learning (Computer Vision) | `--` | 5/5 | 4/5 | **Selected** |
+| **Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision** | Public Safety / Deep Learning (Computer Vision) | `--` | 5/5 | 5/5 | **Selected** |
 | **Motorcycle Helmet Violation Detection and License Plate Recognition Using YOLOv8 and OCR** | Traffic Enforcement / Object Detection & OCR | `--` | 3/5 | 4/5 | Evaluated (Not Selected) |
 
 ---
