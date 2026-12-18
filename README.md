@@ -67,6 +67,12 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
         <td>Overview and justification of the selected thesis topic.</td>
       </tr>
       <tr>
+      </tr>
+      <tr>
+        <td><code>LICENSE.md</code></td>
+        <td>Legal terms and permissions for using, modifying, and distributing.</td>
+      </tr>
+      <tr>
         <td><code>docs/proposals/</code></td>
         <td>Contains the team's proposed thesis topics.</td>
       </tr>
