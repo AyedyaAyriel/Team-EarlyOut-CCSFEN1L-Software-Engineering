@@ -29,7 +29,8 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 │   │   └── WP_BSCS241A_GroupDocuTrackers_DocuTrackNU_Documentation.pdf
 │   ├── requirements/
 │   ├── architecture/
-│   └── testing/
+│   ├── testing/
+│   └── bscs241a-earlyout-topicbank.tex
 │
 └── labs/
     ├── lab_02/
