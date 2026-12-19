@@ -1,6 +1,6 @@
 # REPORT.md | Lab 02: Classical Machine Learning Pipeline
 
-**CCSFE1L Software Engineering** | Week 2 | Pairs | 10 points **Kagahastian, Zet Emerson B.**
+**CCSFE1L Software Engineering** | Week 2 | Pairs | 10 points **Supeña, Rovee Ernest D.**
 
 ## Task 4: Tune Fairly (30 MINS)
 
