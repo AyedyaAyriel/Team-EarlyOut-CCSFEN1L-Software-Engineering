@@ -19,17 +19,28 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
 ├── README.md
 ├── CHARTER.md
 ├── TOPIC.md
+├── LICENSE.md
 │
 ├── docs/
 │   ├── proposals/
 │   │   ├── Helmet-Detection-Proposal.txt
+│   │   ├── WP_BSCS241A_GroupDocuTrackers_DocuTrackNU_Documentation.pdf
 │   │   └── Crowd-Density-Proposal.txt
 │   │
 │   ├── requirements/
 │   ├── architecture/
 │   └── testing/
 │
-└── labs/
+├── labs/
+│   ├── lab_02/
+│   │   ├── LAB_TARUN
+│   │   ├── LAB_KAGAHASTIAN
+│   │   └── LAB_SUPENA
+│   │
+│   ├── lab_03/
+│   │   ├── LAB_TARUN
+│   │   ├── LAB_KAGAHASTIAN
+│   │   └── LAB_SUPENA
 ```
 
 <h1 align="center"> DIRECTORY DESCRIPTION </h1>
@@ -54,6 +65,12 @@ Team-EarlyOut-CCSFEN1L-Software-Engineering/
       <tr>
         <td><code>TOPIC.md</code></td>
         <td>Overview and justification of the selected thesis topic.</td>
+      </tr>
+      <tr>
+      </tr>
+      <tr>
+        <td><code>LICENSE.md</code></td>
+        <td>Legal terms and permissions for using, modifying, and distributing.</td>
       </tr>
       <tr>
         <td><code>docs/proposals/</code></td>
