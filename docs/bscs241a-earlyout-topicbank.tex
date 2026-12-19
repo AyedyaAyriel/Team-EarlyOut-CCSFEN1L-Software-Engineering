@@ -1,0 +1,263 @@
+% =============================================================================
+%  CCSFEN1L Software Engineering | Topic Bank Submission (3 thesis ideas)
+%  2nd Term, A.Y. 2026-2027                                     A4 paper
+%
+%  This file uses no packages: it compiles with plain LaTeX on any
+%  installation (pdfLaTeX, XeLaTeX, or LuaLaTeX; Overleaf's default works).
+%
+%  HOW TO USE
+%  1. Fill in the team details in PART A below.
+%  2. Fill in the three topics in PART B, best idea first (Rank 1).
+%     Replace every \hint{...} with your own text (delete the \hint command).
+%  3. Mark compute options with \yes or \no. Set the two 1-5 scores in the
+%     last two braces of \begin{topic}: {interest}{feasibility}.
+%  4. Compile twice, so that the page count in the footer is correct.
+%  5. Submit the PDF, and commit this .tex file to docs/ in your repository.
+% =============================================================================
+\documentclass[a4paper,11pt]{article}
+\usepackage{graphicx}
+% ---------------------------------------------------------------- A4 page layout
+% 210 mm x 297 mm, 25 mm side margins, 20 mm top margin
+\setlength{\paperwidth}{210mm}
+\setlength{\paperheight}{297mm}
+\ifdefined\pdfpagewidth \pdfpagewidth=\paperwidth \pdfpageheight=\paperheight \fi
+\ifdefined\pagewidth \pagewidth=\paperwidth \pageheight=\paperheight \fi
+\setlength{\hoffset}{0pt}
+\setlength{\voffset}{0pt}
+\setlength{\textwidth}{160mm}
+\setlength{\oddsidemargin}{\dimexpr 25mm - 1in\relax}
+\setlength{\evensidemargin}{\oddsidemargin}
+\setlength{\topmargin}{\dimexpr 20mm - 1in\relax}
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{0pt}
+\setlength{\textheight}{245mm}
+\setlength{\footskip}{12mm}
+
+% ---------------------------------------------------------------- font
+% LaTeX's standard font, Computer Modern. For a sans-serif look instead,
+% remove the % at the start of the next line.
+% \renewcommand{\familydefault}{\sfdefault}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\fboxsep}{6pt}
+\setlength{\fboxrule}{0.5pt}
+\renewcommand{\arraystretch}{1.35}
+
+% ---------------------------------------------------------------- helpers
+% Placeholder text, in italics. Replace \hint{...} with your answer.
+\newcommand{\hint}[1]{\textit{#1}}
+% Check boxes: \yes is ticked, \no is empty
+\newcommand{\tickbox}[1]{{\setlength{\unitlength}{1pt}\raisebox{-0.5pt}{\begin{picture}(8,8)\put(0,0){\framebox(8,8){}}#1\end{picture}}}}
+\newcommand{\no}{\tickbox{}}
+\newcommand{\yes}{\tickbox{\put(0,0.3){\makebox(8,8){\footnotesize$\times$}}}}
+% Small heading inside boxes and tables
+\newcommand{\caps}[1]{\textbf{\footnotesize\MakeUppercase{#1}}}
+% A full-width box
+\newcommand{\fullbox}[1]{\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \setlength{\parskip}{3pt}#1}}}
+% One answer field: a label and a framed box
+\newcommand{\field}[2]{\par\vspace{5pt}\fullbox{\caps{#1}\par\vspace{1pt}#2}\par}
+% A line to write or sign on
+\newcommand{\writeline}[1]{\rule[-0.4ex]{#1}{0.4pt}}
+
+% ---------------------------------------------------------------- topic environment
+% \begin{topic}{rank}{working title}{source lab}{paradigm}{interest 1-5}{feasibility 1-5}
+\makeatletter
+\newenvironment{topic}[6]{%
+  \expandafter\gdef\csname tb@title@#1\endcsname{#2}%
+  \expandafter\gdef\csname tb@lab@#1\endcsname{#3}%
+  \expandafter\gdef\csname tb@int@#1\endcsname{#5}%
+  \expandafter\gdef\csname tb@fea@#1\endcsname{#6}%
+  \clearpage
+  \noindent\rule{\linewidth}{1.2pt}\par\vspace{2pt}
+  \noindent\caps{Topic #1 \textbar\ #3 \textbar\ #4}\hfill\fbox{\textbf{Rank #1}}\par\vspace{4pt}
+  {\Large\bfseries #2\par}\vspace{6pt}
+  Team interest: \textbf{#5}/5\quad\textbar\quad Feasibility: \textbf{#6}/5\par\vspace{2pt}
+  \noindent\rule{\linewidth}{0.4pt}\par
+}{\par}
+\newcommand{\topicfield}[2]{\csname tb@#1@#2\endcsname}
+
+% ---------------------------------------------------------------- footer with "Page X of Y"
+\def\ps@topicbank{%
+  \let\@oddhead\@empty \let\@evenhead\@empty
+  \def\@oddfoot{\footnotesize CCSFEN1L Software Engineering \textbar\ Topic Bank Submission
+    \textbar\ \TeamName\hfil Page \thepage\ of \pageref{tb@lastpage}}%
+  \let\@evenfoot\@oddfoot}
+\AtEndDocument{\label{tb@lastpage}}
+\makeatother
+\pagestyle{topicbank}
+
+% =============================================================================
+%  PART A | TEAM DETAILS (fill in)
+% =============================================================================
+\newcommand{\TeamName}{Team EarlyOut}
+\newcommand{\Section}{BSCS241A}
+\newcommand{\Repository}{https://github.com/AyedyaAyriel/Team-EarlyOut-CCSFEN1L-Software-Engineering/tree/main}
+\newcommand{\DateSubmitted}{December 19, 2026}
+\newcommand{\Adviser}{}
+% Members: full name and role
+\newcommand{\MemberOne}{Tarun, Ija Iriel E.}   \newcommand{\RoleOne}{Project Lead / Scrum Master}
+\newcommand{\MemberTwo}{Kagahastian, Zet Emerson B.}   \newcommand{\RoleTwo}{Technical Lead}
+\newcommand{\MemberThree}{Supeña, Rovee Ernest D.} \newcommand{\RoleThree}{Research Lead}
+
+
+\begin{document}
+\thispagestyle{topicbank}
+
+% ---------------------------------------------------------------- title block
+\noindent\rule{\linewidth}{1.2pt}\par\vspace{4pt}
+\caps{CCSFEN1L Software Engineering \textbar\ 2nd Term, A.Y. 2026-2027}\par\vspace{6pt}
+{\LARGE\bfseries Topic Bank Submission\par}\vspace{4pt}
+{\large Three thesis ideas, ranked\par}\vspace{6pt}
+\noindent\rule{\linewidth}{0.4pt}\par\vspace{8pt}
+
+% ---------------------------------------------------------------- team details
+\noindent\begin{tabular}{@{}p{33mm}p{122mm}@{}}
+  \textbf{Team name}      & \TeamName \\
+  \textbf{Section}        & \Section \\
+  \textbf{Repository}     & \texttt{\Repository} \\
+  \textbf{Adviser}        & \Adviser \\
+  \textbf{Date submitted} & \DateSubmitted \\
+\end{tabular}
+
+\vspace{8pt}
+\noindent\begin{tabular}{@{}p{93mm}p{62mm}@{}}
+  \hline
+  \caps{Member} & \caps{Role} \\ \hline
+  \MemberOne   & \RoleOne \\
+  \MemberTwo   & \RoleTwo \\
+  \MemberThree & \RoleThree \\
+\end{tabular}
+
+\vspace{12pt}
+\fullbox{\caps{Instructions}\par\small
+  \begin{enumerate}
+    \setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+    \item Choose your team's \textbf{three strongest ideas} from \texttt{TOPIC\_BANK.md} and rank them; Rank 1 is the topic you most want to propose.
+    \item Fill in every field for each topic, one page per topic. Write in plain, specific sentences, and replace all hint text in italics.
+    \item Cite at least \textbf{two sources} per topic in IEEE style for the closest existing work.
+    \item Score each topic from 1 to 5 for \textbf{team interest} and \textbf{feasibility} (data access, compute, and skills within one term).
+    \item Every member reviews the final version before submission (page \pageref{sec:signoff}).
+    \item Grading: 50 points for this submission and 50 points from the peer evaluation (see the rubric).
+  \end{enumerate}}
+
+% =============================================================================
+%  PART B | THE THREE TOPICS (fill in; best idea first)
+%  \begin{topic}{rank}{working title}{source lab}{paradigm}{interest}{feasibility}
+% =============================================================================
+
+% ------------------------------------------------------------------ TOPIC 1
+\begin{topic}{1}{Real-Time Crowd Density Estimation in University Hallways and Canteens Using CSRNet and Computer Vision}{Lab 03}{Deep learning and computer vision}{5}{4}
+
+\field{Idea (one sentence)}{\hint{We will develop and evaluate a real-time crowd density estimation using CSRNet and computer vision that generates pixel-level density maps to count people in high-traffic university canteens and hallways, especially during event and emergency, measured by its crowd-counting accuracy and real-time processing speed. }}
+
+\field{Problem it addresses}{\hint{High foot traffic in enclosed university canteens and hallways creates severe bottlenecks during peak class transitions, campus events, and emergencies. Traditional CCTV systems primarily record activities without automatically estimating crowd density or identifying areas experiencing overcrowding in real-time. Existing crowd-counting approaches may also struggle with lighting, occlusion, and camera-angle perspectives due to limited campus-specific data. }}
+
+\field{Closest existing work}{\hint{Study [1] evaluated multiple deep learning architectures for campus crowd counting and safety monitoring, with MCNN + CANNet achieving the best reported performance. Study [2] introduced CSRNet, a deep learning architecture using VGG-16 network and dilated convolutional layers for crowd counting and density map generation. Our study applies CSRNet to real-time crowd density estimation in university canteens and hallways.}
+  \begin{enumerate}\small\setlength{\itemsep}{0pt}
+    \item[{[1]}] \hint{T. R, V. M, V. Gopinath, K. M. Subramanian and V. L. Jothi, "Deep Learning Based Crowd Counting for Campus Safety Monitoring," 2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA), Coimbatore, India, 2025, pp. 1626-1633, doi: 10.1109/ICIRCA65293.2025.11089664.}
+    \item[{[2]}] \hint{Y. Li, X. Zhang and D. Chen, "CSRNet: Dilated Convolutional Neural Networks for Understanding the Highly Congested Scenes," 2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition, Salt Lake City, UT, USA, 2018, pp. 1091-1100, doi: 10.1109/CVPR.2018.00120.}
+  \end{enumerate}}
+
+\field{Data needed}{\hint{The study will use publicly available benchmark datasets, including ShanghaiTech Part A and Part B, UCF-QNRF, and the Mall Dataset, along with custom images and video frames collected from university canteens and hallways with different crowd levels.}}
+
+\field{Compute needed}{\yes~Google Colab \quad \yes~Laptop \quad \yes~Simulator \quad \yes~Device (phone, microcontroller, sensor)\par
+  \hint{Details: Python, PyTorch (CSRNet architecture), OpenCV (video stream capture, frame preprocessing, and real-time face blurring), NumPy/SciPy (Gaussian kernel ground-truth density map generation), routing/graph logic (e.g., shortest/safest path calculation), and Google Colab GPU or a local CUDA-enabled GPU for training, evaluation, and FPS benchmarking.}}
+
+\field{Biggest risk}{\hint{The model's ability to maintain accurate crowd estimation in actual university environment due to lighting variations, severe occlusions, and differences between public benchmark datasets and university collected images. Limited access to suitable campus camera may also affect dataset development. }}
+
+\field{Explanation of our work}{\hint{We will build a system that estimates how many people are in a university canteen or hallway from camera images and video, and flags areas that are getting too crowded. First, we will pretrain CSRNet on public benchmark datasets (ShanghaiTech Part A and B, UCF-QNRF, and the Mall Dataset). We will then fine-tune it on images and video frames we collect from NU Laguna canteens and hallways at different crowd levels, with school permission. Each person in our local images will be marked with a head point, and OpenCV and NumPy/SciPy will turn these points into Gaussian-based ground-truth density maps for training.}}
+\end{topic}
+
+% ------------------------------------------------------------------ TOPIC 2
+\begin{topic}{2}{Web-Based School Document Request and Tracking System}{Lab 04}{Generative AI and LLMs}{4}{4}
+
+\field{Idea (one sentence)}{\hint{We will develop and evaluate an intelligent web-based school document request and tracking system that uses machine learning to predict document processing times  based on historical request records, measured by prediction error and system performance. }}
+
+\field{Problem it addresses}{\hint{Manual school document requests require physical queuing, provide limited visibility into processing progress or fees beforehand, and complicate registrar workflows when separating standard student requests from alumni requests requiring identity verification. Students and alumnis also experience uncertainty regarding the completion of document request due to difference processing times, depending on the type of document. }}
+
+\field{Closest existing work}{\hint{Study [1] developed a web-based document request and tracking for Madridejos Community College, including real-time request monitoring, centralized record management, and automated receipt generation. Study [2] also developed a web-based document tracking system for University of Northern Philippines called DocTrack, with document submission, approval monitoring, status tracking, and archiving. Our proposed study aims to enhance document tracking and request through integration of machine learning. }
+  \begin{enumerate}\small\setlength{\itemsep}{0pt}
+    \item[{[1]}] \hint{Journal, I. J. C. S. M. C. and Lauron, V. S. D. (2026) “Design and Development of a Document Request and Tracking System for Madridejos Community College,” International Journal of Computer Science and Mobile Computing (IJCSMC), 15(4), pp. 28–37. doi: 10.47760/IJCSMC.2026.V15I04.004.}
+    \item[{[2]}] \hint{“DocTrack: A Dynamic Document Tracking System for the University of Northern Philippines”, JITC, vol. 4, no. 2, Dec. 2022, doi: 10.69478/JITC2022v4n2a03}
+  \end{enumerate}}
+
+\field{Data needed}{\hint{Relational records covering requester profiles (student/alumni classification, student numbers, graduation details), document types and fee schedules, request status logs, and hashed registrar administrator credentials, simulated records for preliminary testing if needed. }}
+
+\field{Compute needed}{\yes~Google Colab \quad \yes~Laptop \quad \yes~Simulator \quad \yes~Device (phone, microcontroller, sensor)\par
+  \hint{Standard web development stack HTML5, CSS3 (Flexbox/Grid/Bootstrap), JavaScript (client-side validation, dynamic table filtering, and dashboard charts), PHP (server-side validation, session authentication, and PDO/SQL CRUD transactions), MySQL relational database, Python, Pandas and Numpy for data processing, laptop for model development, integration and testing, and Google Colab for optional model experimentation. }}
+
+\field{Biggest risk}{\hint{The availability and quality of documents processing needed for the machine learning model. Lacking actual records containing processing durations can produce unreliable prediction outcome.}}
+
+\field{Explanation of our work}{\hint{We will build a web-based system where students and alumni can request school documents online, see the fees upfront, and track the status of each request without queuing at the registrar's office. Requests are classified as student or alumni, and alumni requests go through an identity verification step. Registrar staff use an admin dashboard (secured with hashed credentials and session authentication) to review, process, and update requests, and every status change is saved to a log. The system is built with HTML, CSS, and JavaScript on the front end, PHP on the server, and a MySQL database that stores requester profiles, document types and fees, and request status logs.}}
+\end{topic}
+
+% ------------------------------------------------------------------ TOPIC 3
+\begin{topic}{3}{Motorcycle Helmet Violation Detection and License Plate Recognition Using YOLOv8 and OCR}{Lab 08}{Edge AI and TinyML}{3}{3}
+
+\field{Idea (one sentence)}{\hint{An automated traffic monitoring pipeline combining YOLOv8 for real-time motorcycle and rider helmet detection with Optical Character Recognition (OCR) (such as PaddleOCR or EasyOCR) to extract license plate numbers from unhelmeted riders.}}
+
+\field{Problem it addresses}{\hint{Manual enforcement of motorcycle helmet laws by campus security or traffic enforcers is inconsistent, labor-intensive, and prone to human oversight during rush hours.}}
+
+\field{Closest existing work}{\hint{Study [1] proposed an end-to-end YOLOv8 and EasyOCR pipeline that detects and tracks motorcycles, helmet status, and license plates in traffic video.Study [2] proposed a two-step approach for Indian roads: DetectNet\_v2 first localizes riders, then YOLOv8 detects helmet status and number plates, with OCR reading the plates. }
+  \begin{enumerate}\small\setlength{\itemsep}{0pt}
+    \item[{[1]}] \hint{A. Charef, Z. Jarir, and M. Quafafou, "Real-Time Multi-class Helmet Violation Detection Using YOLOv8 with License Plate Recognition," in Digital Technologies and Applications (ICDTA 2024), Lecture Notes in Networks and Systems, vol. 1101, Springer, Cham, 2024, pp. 263-273, doi: 10.1007/978-3-031-68675-7_26.}
+    \item[{[2]}] \hint{U. U. Deshpande et al., "Computer-vision based automatic rider helmet violation detection and vehicle identification in Indian smart city scenarios using NVIDIA TAO toolkit and YOLOv8," Frontiers in Artificial Intelligence, vol. 8, art. 1582257, 2025, doi: 10.3389/frai.2025.1582257. }
+  \end{enumerate}}
+
+\field{Data needed}{\hint{Annotated roadway and campus-gate images/videos containing motorcycles, riders with and without helmets, and clearly visible license plates under varying speeds and lighting conditions.
+}}
+
+\field{Compute needed}{\yes~Google Colab \quad \yes~Laptop \quad \yes~Simulator \quad \yes~Device (phone, microcontroller, sensor)\par
+  \hint{Python, Ultralytics YOLOv8, OpenCV, PaddleOCR/EasyOCR, and Google Colab GPU for training and testing detection/OCR models.
+}}
+
+\field{Biggest risk}{\hint{Motion blur and low camera resolution on moving motorcycles, which frequently causes OCR character misreads on small or angled license plates, alongside limited campus-specific traffic volume compared to public highways.}}
+
+\field{Explanation of our work}{\hint{We will build a system that watches a camera feed of motorcycles, flags riders who are not wearing helmets, and reads the plate numbers of those riders so each violation can be logged. We will collect images and video frames of motorcycles, riders, helmets, and plates from campus gates and nearby roads, with permission, and add public helmet and plate datasets from Kaggle or Roboflow where useful. We will label them in LabelImg or Roboflow using three classes: rider with helmet, rider without helmet, and plate. YOLOv8 will be fine-tuned on this combined data. Because public datasets mostly come from other countries, the local images are what will test whether the model works on Philippine plates and riding conditions.}}
+\end{topic}
+
+% =============================================================================
+%  PART C | SUMMARY AND SIGN-OFF (the table fills itself from Part B)
+% =============================================================================
+\clearpage
+{\Large\bfseries Ranking Summary\par}\vspace{8pt}
+\noindent\begin{tabular}{@{}c p{58mm} l c c c@{}}
+  \hline
+  \caps{Rank} & \caps{Working title} & \caps{From} & \caps{Interest} & \caps{Feasibility} & \caps{Total} \\ \hline
+  1 & \topicfield{title}{1} & \topicfield{lab}{1} & \topicfield{int}{1} & \topicfield{fea}{1} & \the\numexpr\topicfield{int}{1}+\topicfield{fea}{1}\relax \\
+  2 & \topicfield{title}{2} & \topicfield{lab}{2} & \topicfield{int}{2} & \topicfield{fea}{2} & \the\numexpr\topicfield{int}{2}+\topicfield{fea}{2}\relax \\
+  3 & \topicfield{title}{3} & \topicfield{lab}{3} & \topicfield{int}{3} & \topicfield{fea}{3} & \the\numexpr\topicfield{int}{3}+\topicfield{fea}{3}\relax \\
+  \hline
+\end{tabular}
+
+\vspace{10pt}
+\field{Why Rank 1 is our first choice}{\hint{Three to five sentences: why this idea, why this team, and what would make you switch to Rank 2.}}
+
+\vspace{14pt}
+{\large\bfseries Team Sign-off\par}\label{sec:signoff}\vspace{4pt}
+We confirm that every member has read this submission, that the ideas are our own, and that every source we used is cited.\par\vspace{10pt}
+{\renewcommand{\arraystretch}{2.4}%
+\noindent\begin{tabular}{@{}p{72mm}p{48mm}p{30mm}@{}}
+  \caps{Member} & \caps{Signature} & \caps{Date} \\ \hline
+  \MemberOne   & \begin{center}
+      \includegraphics[width=0.2\textwidth]{Tarun.jpg}
+  \end{center} & {12/19/2026} \\
+  \MemberTwo   & \begin{center}
+      \includegraphics[width=0.2 \textwidth]{Kaga.png}
+  \end{center} & {12/19/2026} \\
+  \MemberThree & \begin{center}
+      \includegraphics[width=0.1 \textwidth]{Supena.png}
+  \end{center} & {12/19/2026} \\
+\end{tabular}}
+
+\vspace{16pt}
+\fullbox{\caps{For the instructor}\par\vspace{4pt}
+  Decision:\quad \no~Approved as ranked \quad \no~Approved, use Rank \writeline{8mm} \quad \no~Revise and resubmit\par\vspace{10pt}
+  Remarks:\par\vspace{12pt}
+  \writeline{\linewidth}\par\vspace{12pt}
+  \writeline{\linewidth}\par\vspace{14pt}
+  Signature \writeline{60mm}\hfill Date \writeline{35mm}}
+
+\end{document}
