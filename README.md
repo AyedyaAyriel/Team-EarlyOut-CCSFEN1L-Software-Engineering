@@ -15,32 +15,31 @@ cd Team-EarlyOut-CCSFEN1L-Software-Engineering
 
 ```
 Team-EarlyOut-CCSFEN1L-Software-Engineering/
-│
 ├── README.md
 ├── CHARTER.md
 ├── TOPIC.md
 ├── LICENSE.md
+├── .gitignore
+├── requirements.txt
 │
 ├── docs/
 │   ├── proposals/
+│   │   ├── Crowd-Density-Proposal.txt
 │   │   ├── Helmet-Detection-Proposal.txt
-│   │   ├── WP_BSCS241A_GroupDocuTrackers_DocuTrackNU_Documentation.pdf
-│   │   └── Crowd-Density-Proposal.txt
-│   │
+│   │   └── WP_BSCS241A_GroupDocuTrackers_DocuTrackNU_Documentation.pdf
 │   ├── requirements/
 │   ├── architecture/
 │   └── testing/
 │
-├── labs/
-│   ├── lab_02/
-│   │   ├── LAB_TARUN
-│   │   ├── LAB_KAGAHASTIAN
-│   │   └── LAB_SUPENA
-│   │
-│   ├── lab_03/
-│   │   ├── LAB_TARUN
-│   │   ├── LAB_KAGAHASTIAN
-│   │   └── LAB_SUPENA
+└── labs/
+    ├── lab_02/
+    │   ├── LAB_TARUN/
+    │   ├── LAB_KAGAHASTIAN/
+    │   └── LAB_SUPENA/
+    └── lab_03/
+        ├── LAB_TARUN/
+        ├── LAB_KAGAHASTIAN/
+        └── LAB_SUPENA/
 ```
 
 <h1 align="center"> DIRECTORY DESCRIPTION </h1>
